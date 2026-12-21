@@ -1,0 +1,5 @@
+This is a sample essay for Slot 1. Replace this file with your own text before building the add-in.
+
+The TypewriterAddin will type this text character by character when you press Ctrl+Shift+1 in Word. Each keypress outputs one character from this file, making it appear as though you are typing in real time.
+
+To use your own content, simply replace everything in this file with your essay, save it, close Word, and run the build script again.
